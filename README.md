@@ -94,6 +94,10 @@ If this tool saves you time, you can [buy me a coffee on Ko-fi](https://ko-fi.co
 
 Not affiliated with or endorsed by KORG. volca is a trademark of KORG Inc. Use at your own risk and keep backups of your samples.
 
+## Privacy
+
+Nothing you create is sent to a server: your data stays in your browser. Privacy policy: <https://volca.monco.io/privacy.html>
+
 ## License
 
 <!-- Choose a license, e.g. MIT, and add a LICENSE file. The protocol port is based on volsa2 (MIT), so keep its copyright notice if you reuse that code. -->
